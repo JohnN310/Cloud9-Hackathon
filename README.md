@@ -1,7 +1,3 @@
-# CLUTCH9
-
-CLUTCH9 is an offline, single-player esports arcade for the Cloud9 × JetBrains hackathon. Each game begins with a three-second countdown and runs for 60 seconds. Set a cabinet nickname, play ranked to save a score, or select Practice to learn the controls.
-
 ## Run locally
 
 Use Node.js 22.12 or newer. Run these commands from the project folder.
